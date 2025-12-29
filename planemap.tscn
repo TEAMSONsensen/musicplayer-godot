@@ -1,0 +1,34 @@
+[gd_scene load_steps=7 format=3 uid="uid://blvk5skvtprdc"]
+
+[ext_resource type="Texture2D" uid="uid://c6kad4sw47111" path="res://image-from-rawpixel-id-6119797-png.png" id="1_3sxip"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7uef0"]
+albedo_color = Color(0.129558, 0.129558, 0.129558, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_rp4h8"]
+material = SubResource("StandardMaterial3D_7uef0")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cnsdw"]
+sky_top_color = Color(0.38427, 0.475233, 0.614051, 1)
+sky_curve = 0.0955921
+sky_cover = ExtResource("1_3sxip")
+sky_cover_modulate = Color(0.43134, 0.43134, 0.43134, 1)
+sun_angle_max = 45.0
+sun_curve = 0.11
+
+[sub_resource type="Sky" id="Sky_h4oyp"]
+sky_material = SubResource("ProceduralSkyMaterial_cnsdw")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_ith6y"]
+background_mode = 2
+sky = SubResource("Sky_h4oyp")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(5.01058, 0, 0, 0, 5.01058, 0, 0, 0, 5.01058, 0, 0, 0)
+mesh = SubResource("PlaneMesh_rp4h8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_ith6y")

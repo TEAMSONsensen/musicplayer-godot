@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bvtxgh8gjsscs"
+path="res://.godot/imported/Adamn Killa - Fall On.mp3-c333b31a1f9f7e03f3996b40113766c5.mp3str"
+
+[deps]
+
+source_file="res://Adamn Killa - Fall On.mp3"
+dest_files=["res://.godot/imported/Adamn Killa - Fall On.mp3-c333b31a1f9f7e03f3996b40113766c5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
